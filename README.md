@@ -1,6 +1,6 @@
 # Xteink X4 Clicks Power Keyboard Firmware
 
-Custom firmware for the **Xteink X4** and **X4 Pro** e-readers, based on [CrossPoint Reader](https://github.com/crosspoint-reader/crosspoint-reader). It adds full support for the **Clicks Power Keyboard** over Bluetooth.
+Custom firmware for the **X4 Pro** e-readers, based on [CrossPoint Reader](https://github.com/crosspoint-reader/crosspoint-reader). It adds full support for the **Clicks Power Keyboard** over Bluetooth.
 
 ## Features
 - Pair the Clicks keyboard and reconnect automatically
@@ -13,8 +13,7 @@ Custom firmware for the **Xteink X4** and **X4 Pro** e-readers, based on [CrossP
 - Faster typing: only the line you are typing on is redrawn
 
 ## Downloads
-Get the latest files from **Releases**:
-- `firmware.bin` for Xteink X4
+Get the latest files from **Release**:
 - `firmware-x4pro.bin` for Xteink X4 Pro
 
 ## Install
@@ -24,7 +23,7 @@ Get the latest files from **Releases**:
 
 ## Pair the keyboard
 1. On the reader, open **Settings > Connectivity** and start scanning.
-2. On the Clicks keyboard, hold **123** and press **0** to enter pairing mode.
+2. On the Clicks keyboard, hold **123** or ***sym*** and press **0** to enter pairing mode.
 3. Select the keyboard and type the passkey shown on screen if asked.
 
 ## Email setup
