@@ -1,4 +1,4 @@
-# Xteink X4 Clicks Power Keyboard Firmware
+# Xteink X4 Pro Clicks Power Keyboard Firmware
 
 Custom firmware for the **X4 Pro** e-readers, based on [CrossPoint Reader](https://github.com/crosspoint-reader/crosspoint-reader). It adds full support for the **Clicks Power Keyboard** over Bluetooth.
 Note: this has been tested on unlocked ***X4 Pro*** Chinese variant. You may try on Global variant at your own risk. 
